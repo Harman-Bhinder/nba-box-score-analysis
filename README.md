@@ -18,7 +18,9 @@ The project uses NBA box score data from the 2024–2025 season, including both 
 - 30 NBA teams
 - 27 original data columns
 
-Source: NBA Player Stats, Season 24/25 by Eduardo Palmieri (Kaggle).
+**Dataset file:** `nba_dailyleaders_full_24_25.csv`
+
+**Original source:** [NBA - Player Stats - Season 24/25](https://www.kaggle.com/datasets/eduardopalmieri/nba-player-stats-season-2425) by Eduardo Palmieri on Kaggle.
 
 ## Technologies Used
 
@@ -57,7 +59,7 @@ Source: NBA Player Stats, Season 24/25 by Eduardo Palmieri (Kaggle).
 ## Contributors
 
 - Harman Bhinder
-- Rupesh Masa
+- Rupesh Mansa
 
 ## Academic Information
 
